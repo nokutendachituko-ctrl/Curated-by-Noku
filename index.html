@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curated by Noku | Event Styling & Decor</title>
+
+  <style>
+    /* RESET */
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Segoe UI', sans-serif;
+    }
+
+    body{
+      background:#000000;
+      color:#ffffff;
+      line-height:1.6;
+    }
+
+    section{
+      padding:80px 20px;
+    }
+
+    /* HERO */
+    .hero{
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+    }
+
+    .logo{
+      max-width:320px;
+      margin-bottom:30px;
+    }
+
+    .neon-heading{
+      font-size:2.8rem;
+      font-weight:700;
+      background:linear-gradient(
+        90deg,
+        #ff4ecd,
+        #ff8a00,
+        #9b5cff,
+        #3bc9ff,
+        #35ffd2
+      );
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      text-shadow:
+        0 0 20px rgba(255,78,205,0.35),
+        0 0 40px rgba(59,201,255,0.25);
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      max-width:600px;
+      opacity:0.85;
+      font-size:1.1rem;
+    }
+
+    /* ABOUT */
+    .about{
+      text-align:center;
+    }
+
+    .about h2{
+      font-size:2rem;
+      margin-bottom:20px;
+    }
+
+    .about p{
+      max-width:700px;
+      margin:0 auto;
+      opacity:0.85;
+    }
+
+    /* GALLERY */
+    .gallery{
+      text-align:center;
+    }
+
+    .gallery h2{
+      font-size:2rem;
+      margin-bottom:40px;
+    }
+
+    .gallery-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+      gap:20px;
+      max-width:1100px;
+      margin:0 auto;
+    }
+
+    .gallery-grid img{
+      width:100%;
+      height:320px;
+      object-fit:cover;
+      border-radius:12px;
+      transition:transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .gallery-grid img:hover{
+      transform:scale(1.05);
+      box-shadow:0 20px 40px rgba(0,0,0,0.4);
+    }
+
+    /* CONTACT */
+    .contact{
+      text-align:center;
+    }
+
+    .contact h2{
+      font-size:2rem;
+      margin-bottom:20px;
+    }
+
+    .contact p{
+      margin-bottom:30px;
+      opacity:0.85;
+    }
+
+    .contact a{
+      display:inline-block;
+      padding:14px 30px;
+      border-radius:40px;
+      text-decoration:none;
+      color:#fff;
+      font-weight:600;
+      background:linear-gradient(90deg, #ff4ecd, #9b5cff);
+      box-shadow:0 0 20px rgba(155,92,255,0.5);
+      transition:transform 0.3s ease;
+    }
+
+    .contact a:hover{
+      transform:translateY(-3px);
+    }
+
+    /* FOOTER */
+    footer{
+      padding:20px;
+      text-align:center;
+      font-size:0.9rem;
+      opacity:0.6;
+    }
+
+    @media(max-width:768px){
+      .neon-heading{
+        font-size:2rem;
+      }
+      .logo{
+        max-width:240px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <img src="images/logo.png" alt="Curated by Noku logo" class="logo">
+
+    <h1 class="neon-heading">
+      Event styling & decor setups
+    </h1>
+
+    <p>
+      Curated decor experiences for personal and corporate events.
+      Every setup is intentional, elevated, and uniquely styled.
+    </p>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2>What I Do</h2>
+    <p>
+      I design and style decor setups for birthdays, celebrations,
+      brand events, corporate functions, and intimate gatherings.
+      Every space is curated to match your vision and elevate the experience.
+    </p>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery">
+    <h2>My Work</h2>
+
+    <div class="gallery-grid">
+      <img src="images/work1.jpg" alt="Event decor">
+      <img src="images/work2.jpg" alt="Event decor">
+      <img src="images/work3.jpg" alt="Event decor">
+      <img src="images/work4.jpg" alt="Event decor">
+      <img src="images/work5.jpg" alt="Event decor">
+      <img src="images/work6.jpg" alt="Event decor">
+      <img src="images/work7.jpg" alt="Event decor">
+      <img src="images/work8.jpg" alt="Event decor">
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+    <h2>Let’s Create Something Beautiful</h2>
+    <p>Get in touch to book or discuss your event.</p>
+
+    <a href="mailto:nokutendachituko@gmail.com">
+      Contact Me
+    </a>
+  </section>
+
+  <footer>
+    © 2026 Curated by Noku
+  </footer>
+
+</body>
+</html>
